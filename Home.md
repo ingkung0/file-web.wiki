@@ -5,4 +5,3 @@
 4. Posting complain : login terlebih dahulu -> isi judul komplain dan komplain yang diinginkan -> tekan kirim -> komplain muncul pada tabel dibawahnya dan pada tabel komplain terbaru  
 5. Melihat komplain(anggota) : login terlebih dahulu -> pilih komplain pada tabel komplain terbaru -> menuju ke page yang menampilkan judul komplain dan isi komplain -> anggota juga bisa memberi rating  
 6. Menghapus anggota/komplain : login terlebih dahulu -> pilih tombol delete pada anggota/komplain yang ingin dihapus
-
